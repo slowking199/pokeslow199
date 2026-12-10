@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#111827">
+<title>pokeslow199 — Game Library</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="topbar">
+  <a class="brand" href="#" aria-label="pokeslow199 home"><span class="brand-mark">P</span><span>pokeslow<span class="accent">199</span></span></a>
+  <nav aria-label="Main navigation">
+    <button class="nav-btn active" data-view="library">Game Library</button>
+    <button class="nav-btn" data-view="eaglecraft">EagleCraft</button>
+    <button class="nav-btn" data-view="browser">My Browser</button>
+    <button class="nav-btn" data-view="submit">Submit Code</button>
+  </nav>
+</header>
+
+<main>
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow">YOUR GAMES. YOUR LIBRARY.</p>
+      <h1>Find your next<br><span class="accent">favorite game.</span></h1>
+      <p class="muted">A growing collection of games with clear sources and reuse permissions.</p>
+      <div class="hero-actions">
+        <button class="primary" data-jump="library">Explore games <span aria-hidden="true">↗</span></button>
+        <button class="secondary" data-jump="submit">Submit a game</button>
+      </div>
+    </div>
+    <div class="hero-stat">
+      <div class="stat-number">1,900</div>
+      <div class="stat-label">GAME LIBRARY GOAL</div>
+      <div class="stat-progress"><span></span></div>
+      <p class="muted small">Games are added after source and license checks.</p>
+    </div>
+  </section>
+
+  <section id="library" class="view active">
+    <div class="section-heading">
+      <div><p class="eyebrow">THE COLLECTION</p><h2>Game Library</h2></div>
+      <span class="count-pill">Starter catalog · 0 verified games</span>
+    </div>
+    <div class="toolbar">
+      <label class="search"><span aria-hidden="true">⌕</span><input id="search" type="search" placeholder="Search games..." autocomplete="off"></label>
+      <select id="category" aria-label="Filter by category">
+        <option value="all">All categories</option><option value="arcade">Arcade</option><option value="puzzle">Puzzle</option><option value="strategy">Strategy</option><option value="adventure">Adventure</option>
+      </select>
+    </div>
+    <div id="game-grid" class="game-grid">
+      <div class="empty-state"><div class="empty-icon">✦</div><h3>Your library starts here</h3><p>Verified games will appear here after their source and reuse license are checked.</p><button class="secondary" data-jump="submit">Suggest a game</button></div>
+    </div>
+  </section>
+
+  <section id="eaglecraft" class="view">
+    <div class="section-heading"><div><p class="eyebrow">SEPARATE GAME AREA</p><h2>EagleCraft</h2></div><span class="count-pill">Separate section</span></div>
+    <div class="feature-panel">
+      <div class="feature-icon">⛏</div>
+      <div><h3>EagleCraft lives here</h3><p class="muted">This section is reserved for EagleCraft. Before embedding or redistributing it, confirm the project's current terms and use an official, permitted source.</p><a class="text-link" href="https://eaglercraft.com/" target="_blank" rel="noopener noreferrer">Visit the project's site ↗</a></div>
+    </div>
+  </section>
+
+  <section id="browser" class="view">
+    <div class="section-heading"><div><p class="eyebrow">PLAY AREA</p><h2>My Browser</h2></div></div>
+    <div class="browser-panel">
+      <div class="browser-bar"><span class="window-dot"></span><span class="window-dot"></span><span class="window-dot"></span><div class="address">Approved game preview</div></div>
+      <div class="browser-content"><div class="empty-icon">▣</div><h3>Your game viewing area</h3><p class="muted">Approved games can be opened here when their hosting and embedding permissions allow it.</p><p class="notice">This is a game viewer, not a proxy. It does not bypass school or network restrictions.</p></div>
+    </div>
+  </section>
+
+  <section id="submit" class="view">
+    <div class="section-heading"><div><p class="eyebrow">COMMUNITY</p><h2>Submit Code</h2></div></div>
+    <div class="submit-layout">
+      <form id="submit-form" class="submit-card">
+        <label>Game name<input id="game-name" required maxlength="70" placeholder="e.g. Tiny Space Adventure"></label>
+        <label>Source URL<input id="source-url" type="url" required placeholder="https://..."></label>
+        <label>Code or notes<textarea id="game-code" rows="7" placeholder="Paste code or describe the game. Submissions are stored as text and are never executed here."></textarea></label>
+        <label class="choice"><input type="checkbox" id="publish"> I'd like to submit this for public review</label>
+        <button class="primary" type="submit">Save submission</button>
+        <p id="form-message" class="form-message" role="status"></p>
+      </form>
+      <aside class="review-note"><h3>How publishing works</h3><ol><li>Your submission is saved as a draft on this device.</li><li>Public requests need a human license and safety review.</li><li>Nothing is automatically published or executed.</li></ol><p class="muted small">This starter version has no shared server yet, so drafts stay in this browser. A backend and moderation process are needed for community-wide submissions.</p></aside>
+    </div>
+  </section>
+</main>
+<footer><span>pokeslow199</span><span>Built for games, discovery, and responsible sharing.</span></footer>
+<script src="app.js"></script>
+</body>
+</html>
